@@ -1,37 +1,30 @@
-Hello, I'm Ali 👋
-I am a Data Engineer candidate, and my interest in the programming world grows every day! I am constantly striving to learn and improve in this field. Currently, I am gaining experience through the projects I am working on.
+# Merhaba, ben Ali Çağan 👋
 
+**Yerel işletmeler için sinematik web siteleri tasarlıyorum.**
+Kafe, restoran, berber, klinik… Gerçek görüntülerle hazırlanan, telefonda hızlı açılan, ilk saniyede "vay" dedirten siteler.
 
-🛠️ Technologies and Tools I Use 🚀
+🌐 **[alicagan.com](https://alicagan.com)** · Türkiye'nin her yerine online hizmet
 
-⚙️ Tools & Technologies
+---
 
-🐍 Python (Data Processing & Automation)
+### Ne yapıyorum
 
-📊 SQL
+- 🎬 **Gerçek video ve fotoğraflarla tasarım:** Hazır şablon değil; her işletmeye özel bir hikâye
+- 📱 **Mobil öncelikli:** Müşterilerinizin çoğu sitenize telefondan girer
+- ⚡ **Hızlı ve güvenli altyapı:** Cloudflare üzerinde, dünya genelinde önbellekli
+- 🍽️ **İşe yarayan detaylar:** Menü, rezervasyon, harita, çalışma saatleri, tek dokunuşla arama
 
-🛢️ MySQL
+### Kullandığım araçlar
 
-🛢️ Oracle
+`HTML` `CSS` `JavaScript` `React` `Vite` `Three.js` `Cloudflare Workers` `Git & GitHub`
 
-🌬️ Apache Airflow
+Veri tarafından gelen bir geçmişim de var: `Python` `SQL` `Apache Airflow` `Docker`
 
-🐳 Docker
+### İletişim
 
-🐙 Git & GitHub
+- 🌐 Web: [alicagan.com](https://alicagan.com)
+- ✉️ E-posta: alicagan@icloud.com
+- 💬 WhatsApp: 0531 924 86 77
+- 💼 LinkedIn: [Ali Çağan](https://www.linkedin.com/in/ali-%C3%A7a%C4%9Fan-463413195/)
 
-🛢️ DBeaver
-
-📮 Postman (API Testing & Development)
-
-📂 JSON (Data Formatting & Processing)
-
-
-Contact 📬
-You can reach me through the following:
-
-- GitHub: [@AliGitHub](https://github.com/aliicagan)
-- LinkedIn: [Ali's LinkedIn](https://www.linkedin.com/in/ali-%C3%A7a%C4%9Fan-463413195/)
-
-
-
+*Web siteniz yok mu ya da eskidi mi? Size özel bir demo hazırlayayım; beğenirseniz konuşuruz.*
